@@ -1,2 +1,6 @@
-this contains info about the project.
-this contains setup related info. sdafasd
+Project Overview
+Tools & Technologies
+Installation Steps
+How to Run Tests
+Test Reports
+GitHub Actions (CI/CD)
